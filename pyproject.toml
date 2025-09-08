@@ -1,0 +1,17 @@
+[project]
+name = "research-orchestrator"
+version = "0.1.0"
+description = "Multi-agent deep research orchestrator for comprehensive world analysis"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=1.54.0",
+    "rich>=13.7.0",
+    "click>=8.1.0",
+    "pydantic>=2.5.0",
+    "aiosqlite>=0.19.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+research = "orchestrator.main:main"
